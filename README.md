@@ -12,5 +12,4 @@ The paper uses Ethiopia (2020–2026) as a comparative case and concludes with s
 Central Bank of Sudan (CBOS), Central Bureau of Statistics (CBS), World Bank (WGI), African Development Bank (AfDB), Transparency International (CPI), IPC, and BNP Paribas Economic Research.
 
 ## Full Paper
-- [Download Policy Analysis (PDF)](./Sudan%20ESG.pdf)
 - [Download Policy Analysis (PDF)](./Sudan%20ESG.pdf?raw=true)
