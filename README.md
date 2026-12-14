@@ -13,3 +13,4 @@ Central Bank of Sudan (CBOS), Central Bureau of Statistics (CBS), World Bank (WG
 
 ## Full Paper
 - [Download Policy Analysis (PDF)](./Sudan%20ESG.pdf)
+- [Download Policy Analysis (PDF)](./Sudan%20ESG.pdf?raw=true)
